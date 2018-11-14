@@ -3,21 +3,26 @@ Here below an attempt of explaining the meaning of each one of them and the <val
 
 ***
 
-* **resume** Resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values <1> for yes and <0> for no.
+* **resume <val>**, resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values <1> for yes and <0> for no.
+* **resume_u <val>**, resume the populations needed for the velocity (u) and density fields. Takes values <1> for yes and <0> for no. 
+* **resume_t <val>**, resume the populations needed for the temperature field (t). Takes values <1> for yes and <0> for no. 
+* **resume_s <val>**, resume the populations needed for the scalar field (s). Takes values <1> for yes and <0> for no. 
 
-**resume_u** Resume the populations needed for the velocity (u) and density fields. Takes values <1> for yes and <0> for no. 
+***
 
-**resume_t** Resume the populations needed for the temperature field (t). Takes values <1> for yes and <0> for no. 
+* **NX <val>**, number of grid points along the X direction, <val> must be an integer number
+* **NY <val>**, number of grid points along the Y direction, <val> must be an integer number
+* **NZ <val>**, number of grid points along the Z direction, <val> must be an integer number
 
-**resume_s** Resume the populations needed for the scalar field (s). Takes values <1> for yes and <0> for no. 
+* **SX <val>**, domain size along the X direction, <val> can be a floating point number
+* **SY <val>**, domain size along the X direction, <val> can be a floating point number
+* **SZ <val>**, domain size along the X direction, <val> can be a floating point number
 
-NX 100
-NY 100
-NZ 100
+**NOTE:** when the code is used in the streaming mode, one should set SX=NX, SY=NY, SZ=NZ. If the code is used in finite volume mode they can instead be different.
 
-SX 100
-SY 100
-SZ 100
+
+***
+
 
 time_dt 1.0
 time_start 0.0
