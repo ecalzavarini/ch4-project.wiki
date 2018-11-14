@@ -1,23 +1,24 @@
-**DEBUG**
+**DEBUG and PERFORMANCES**
 * #define DEBUG
 * #define DEBUG_MEMORY
 * #define DEBUG_HARD
+* #define TIMING _mesure the execution time_
 
 **RANDOM NUMBERS**
-* #define RANDOM48  /* does enable drand48 , default is our random number generator */
+* #define RANDOM48  _enable drand48, may not work on some machines, the default is our random number generator_
 
 **PARALLEL**
-* #define NEW_SENDRECV  /* does not use itermediate transfer buffers */
+* #define NEW_SENDRECV  _does not use itermediate transfer buffers_ (DEFAULT OPTION)
 
 **OUTPUT**
-* #define OUTPUT_DIAGN_APPEND
-* #define OUTPUT_ASCII
-* #define OUTPUT_H5
-* #define OUTPUT_H5_GRID
-* #define TIMING 
+* #define OUTPUT_DIAGN_APPEND _write in append mode on all the diagnostic .dat files_
+* #define OUTPUT_ASCII _output fields in ascii format, be careful of big files_
+* #define OUTPUT_H5 _HDF5 _data format output. Shall be used in most of the cases_ (DEFAULT OPTION)
+* #define OUTPUT_H5_GRID _write the grid points on the field.h5 files_
+ 
 
 **GRID**
-* #define GRID_REGULAR
+* #define GRID_REGULAR 
 * #define GRID_REFINED /* the default refinement is TANH */ 
 * #define GRID_REFINED_ONESIDED
 * #define GRID_REFINED_BULK
