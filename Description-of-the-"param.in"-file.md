@@ -93,16 +93,16 @@ Amp_s 0.01
 
 ***
 
-time_dump_lagr 100
-particle_number 4000
+* **time_dump_lagr 100**
+* **particle_number 4000**
 
-particle_radius_types 4
-particle_radius_min 1
-particle_radius_max 4
+* **particle_radius_types 4**
+* **particle_radius_min 1**
+**particle_radius_max 4**
 
-particle_density_types 3
-particle_density_min 1
-particle_density_max 10
+**particle_density_types 3**
+**particle_density_min 1**
+**particle_density_max 10**
 
 tau_drag_types 3
 tau_drag_min 1
