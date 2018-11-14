@@ -2,7 +2,7 @@
 * #define DEBUG
 * #define DEBUG_MEMORY
 * #define DEBUG_HARD
-* #define TIMING _mesure the execution time_
+* #define TIMING _mesures the execution time_
 
 **RANDOM NUMBERS**
 * #define RANDOM48  _enable drand48, may not work on some machines, the default is our random number generator_
@@ -18,19 +18,19 @@
  
 
 **GRID**
-* #define GRID_REGULAR 
-* #define GRID_REFINED /* the default refinement is TANH */ 
+* #define GRID_REGULAR _mandatory for the streaming simulations_
+* #define GRID_REFINED _for the finite volume simulations: the default refinement is TANH otherwise one can enforce one of the below options_ 
 * #define GRID_REFINED_ONESIDED
 * #define GRID_REFINED_BULK
 * #define GRID_REFINED_CHEBYSHEV
 * #define GRID_REFINED_SINH
-* #define GRID_REFINED_X  /* activate direction to be refined */
+* #define GRID_REFINED_X  _activate the direction to be refined_
 * #define GRID_REFINED_Y
 * #define GRID_REFINED_Z
-* #define GRID_IRREGULAR_RANDOM
+* #define GRID_IRREGULAR_RANDOM _just a crazy test_ (UNSTABLE)
 
 Our default choice is D3Q19 and is defined at the end of this file
-* #define GRID_POP_D2Q9 
+* #define GRID_POP_D2Q9 _the only option for 2D simulations_
 * #define GRID_POP_D3Q15
 * #define GRID_POP_D3Q19
 * #define GRID_POP_D3Q27
