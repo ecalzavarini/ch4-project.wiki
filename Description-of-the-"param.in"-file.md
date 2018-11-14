@@ -69,29 +69,32 @@ Here below an attempt of explaining the meaning of each one of them and the {val
 * **attenuation** 0.0390625  
 
 ***
+Parameters related to melting functionalities 
 
-T_solid -0.5
-latent_heat 1
-specific_heat 1
-tau_solid 1.1
-layer_height 20
-cavity_radius 40
-cavity_SX 50
-cavity_SY 25
-cavity_SZ 50
-
-***
-
-tau_s 0.8
-S_bot 1.
-S_top 0.
-S_ref 0.0
-
-beta_s 0.001897778
-
-Amp_s 0.01
+* **T_solid -0.5**
+* **latent_heat 1**
+* **specific_heat 1**
+* **tau_solid 1.1**
+* **layer_height 20**
+* **cavity_radius 40**
+* **cavity_SX 50**
+* **cavity_SY 25**
+* **cavity_SZ 50**
 
 ***
+Parameters for the scalar field
+
+* **tau_s 0.8**
+* **S_bot 1.**
+* **S_top 0.**
+* **S_ref 0.0**
+
+* **beta_s 0.001897778**
+
+* **Amp_s 0.01**
+
+***
+Paramters for the lagrangian particle tracking
 
 * **time_dump_lagr 100**
 * **particle_number 4000**
@@ -100,45 +103,45 @@ Amp_s 0.01
 * **particle_radius_min 1**
 **particle_radius_max 4**
 
-**particle_density_types 3**
-**particle_density_min 1**
-**particle_density_max 10**
+* **particle_density_types 3**
+* **particle_density_min 1**
+* **particle_density_max 10**
 
-tau_drag_types 3
-tau_drag_min 1
-tau_drag_max 5
+* **tau_drag_types 3**
+* **tau_drag_min 1**
+* **tau_drag_max 5**
 
-beta_coeff_types 1
-beta_coeff_min 3
-beta_coeff_max 3
+* **beta_coeff_types 1**
+* **beta_coeff_min 3**
+* **beta_coeff_max 3**
 
-gravity_coeff_types 10
-gravity_coeff_min 0.1
-gravity_coeff_max 10
+* **gravity_coeff_types 10**
+* **gravity_coeff_min 0.1**
+* **gravity_coeff_max 10**
 
-aspect_ratio_types 10
-aspect_ratio_min 1.
-aspect_ratio_max 10.
+* **aspect_ratio_types 10**
+* **aspect_ratio_min 1.**
+* **aspect_ratio_max 10.**
 
-gyrotaxis_velocity_types 1
-gyrotaxis_velocity_min 0.001
-gyrotaxis_velocity_max 0.002
+* **gyrotaxis_velocity_types 1**
+* **gyrotaxis_velocity_min 0.001**
+* **gyrotaxis_velocity_max 0.002**
 
-rotational_diffusion_types 1
-rotational_diffusion_min 0.001
-rotational_diffusion_max 0.001
+* **rotational_diffusion_types 1**
+* **rotational_diffusion_min 0.001**
+* **rotational_diffusion_max 0.001**
 
-swim_velocity_types 1
-swim_velocity_min 1.0
-swim_velocity_max 1.0
+* **swim_velocity_types 1**
+* **swim_velocity_min 1.0**
+* **swim_velocity_max 1.0**
 
-jump_time_types 1
-jump_time_min 10.0
-jump_time_max 10.0
+* **jump_time_types 1**
+* **jump_time_min 10.0**
+* **jump_time_max 10.0**
 
-critical_shear_rate_types 1
-critical_shear_rate_min 0.0
-critical_shear_rate_max 100.
+* **critical_shear_rate_types 1**
+* **critical_shear_rate_min 0.0**
+* **critical_shear_rate_max 100.**
 
-tau_polymer 50000
-nu_polymer  0.14
+* **tau_polymer 50000**
+* **nu_polymer  0.14**
