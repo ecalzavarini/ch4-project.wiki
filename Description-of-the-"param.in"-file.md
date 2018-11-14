@@ -52,25 +52,25 @@ Parameters for the dynamics of the velocity field
 ***
 Parameters for setting the dynamics of the temperature field
 
-* **tau_t 0.55**
+* **tau_t 0.55** the relaxation time for the BGK equation for dynamics of the temperature. It is related to the thermal diffusivity kappa as kappa = (tau_t - 0.5)/3 therefore {val}>0.5 the suggested upper bound is {val}<2
 
 * **T_bot  0.5**
 * **T_top -0.5**
 * **T_ref  0.0**
-* ** T_ref2 0.0**
+* **T_ref2 0.0**
 * **grad_T_bot 0.0   -0.0078125**
 * **grad_T_top 0.0   -0.0078125**
 
 * **beta_t  0.0001  0.00006944444444444**
-* ** beta2_t 0.0**
+* **beta2_t 0.0**
 
 * **noise_t 0.0 3.e-17**
 
-* ** gravity_x 0.0**  
+* **gravity_x 0.0**  
 * **gravity_y 1.0 ** 
 * **gravity_z 0.0**
 
-* ** Amp_t** 0.0  0.0016  3.91971e-05   0.00005  0.00130208333333333 
+* **Amp_t** 0.0  0.0016  3.91971e-05   0.00005  0.00130208333333333 
 * **attenuation** 0.0390625  
 
 ***
