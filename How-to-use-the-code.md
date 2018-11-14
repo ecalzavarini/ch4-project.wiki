@@ -1,0 +1,1 @@
+Some essential informations concerning the usage of the code.
