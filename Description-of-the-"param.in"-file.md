@@ -1,5 +1,5 @@
 The **_param.in_**  file contains all the input parameters the code needs to be used.
-Here below an attempt of explaining the meaning of each one of them and the {values} they can take.
+Here below an attempt of explaining the meaning of each one of them and the values they can take (denoted {val}).
 
 ***
 
