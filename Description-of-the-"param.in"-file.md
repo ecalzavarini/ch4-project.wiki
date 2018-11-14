@@ -1,71 +1,74 @@
-The _param.in_  file contains all the input parameters the code needs to be used.
-Here below an attempt of explaining the meaning of each one of them and the <value> they can take
+The **_param.in_**  file contains all the input parameters the code needs to be used.
+Here below an attempt of explaining the meaning of each one of them and the {values} they can take.
 
 ***
 
-* **resume <val>**, resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values <1> for yes and <0> for no.
-* **resume_u <val>**, resume the populations needed for the velocity (u) and density fields. Takes values <1> for yes and <0> for no. 
-* **resume_t <val>**, resume the populations needed for the temperature field (t). Takes values <1> for yes and <0> for no. 
-* **resume_s <val>**, resume the populations needed for the scalar field (s). Takes values <1> for yes and <0> for no. 
+* **resume {val}**, resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values {1} for yes and {0} for no.
+* **resume_u {val}**, resume the populations needed for the velocity (u) and density fields. Takes values {1} for yes and <0> for no. 
+* **resume_t {val}**, resume the populations needed for the temperature field (t). Takes values {1} for yes and {0} for no. 
+* **resume_s {val}**, resume the populations needed for the scalar field (s). Takes values {1} for yes and {0} for no. 
 
 ***
 
-* **NX <val>**, number of grid points along the X direction, <val> must be an integer number
-* **NY <val>**, number of grid points along the Y direction, <val> must be an integer number
-* **NZ <val>**, number of grid points along the Z direction, <val> must be an integer number
+* **NX {val}**, number of grid points along the X direction, {val} must be an integer number
+* **NY {val}**, number of grid points along the Y direction, {val} must be an integer number
+* **NZ {val}**, number of grid points along the Z direction, {val} must be an integer number
 
-* **SX <val>**, domain size along the X direction, <val> can be a floating point number
-* **SY <val>**, domain size along the X direction, <val> can be a floating point number
-* **SZ <val>**, domain size along the X direction, <val> can be a floating point number
+* **SX {val}**, domain size along the X direction, {val} can be a floating point number
+* **SY {val}**, domain size along the X direction, {val} can be a floating point number
+* **SZ {val}**, domain size along the X direction, {val} can be a floating point number
 
 **NOTE:** when the code is used in the _streaming mode_, one should set SX=NX, SY=NY, SZ=NZ. If the code is used in _finite volume mode_ they can instead be different.
 
 
 ***
 
-* **time_dt <val>**, time step size, <1.0> in streaming mode, can be different in finite-volume mode
-* **time_start <val>**, set the initial counter time
-* **time_end <val>**, set the final time of the simulation
-* **time_dump_field <val>** define the time interval for writing the eulerian fields during runtime. Eulerian fields are written in binary _HDF5_ data format together with a companion *xdmf* file into the directory _RUN_.
-* **time_dump_diagn <val>** define the time interval for writing the diagnostic measurements, which are written into several ASCII files with the extension _.dat_
+* **time_dt {val}**, time step size, {1.0} in streaming mode, can be different in finite-volume mode
+* **time_start {val}**, set the initial counter time
+* **time_end {val}**, set the final time of the simulation
+* **time_dump_field {val}** define the time interval for writing the eulerian fields during runtime. Eulerian fields are written in binary _HDF5_ data format together with a companion *xdmf* file into the directory _RUN_.
+* **time_dump_diagn {val}** define the time interval for writing the diagnostic measurements, which are written into several ASCII files with the extension _.dat_
 
 ***
 
+* **tau_u {val}** the relaxation time for the BGK equation for dynamics of the velocity and density fields. It is related to the cinematic viscosity _nu_ as _nu_ = (tau_u - 0.5)/3 therefore {val}>0.5 the suggested upper bound is {val}<2
+* **nu_add {val}** additional extra viscosity added to the system as an extra force. NOTE: for the moment it works only if the system is fully periodic.
 
-tau_u 1.0
-nu_add 0.0
+* **ym_wall_velocity_x 0.1** 
+* **ym_wall_velocity_z 0**
+* **yp_wall_velocity_x -0.01**
+* **yp_wall_velocity_z 0**
 
-ym_wall_velocity_x 0.1 
-ym_wall_velocity_z 0
-yp_wall_velocity_x -0.01
-yp_wall_velocity_z 0
+* **Amp_x 0.000**
+* **Amp_y 0.000**
+* **Amp_z 0.000**
 
-Amp_x 0.000
-Amp_y 0.000
-Amp_z 0.000
+* **noise_u 1.e-6**
 
-noise_u 1.e-6
+***
 
-tau_t 0.55
+* **tau_t 0.55**
 
-T_bot  0.5
-T_top -0.5
-T_ref  0.0
-T_ref2 0.0
-grad_T_bot 0.0   -0.0078125
-grad_T_top 0.0   -0.0078125
+* **T_bot  0.5**
+* **T_top -0.5**
+* **T_ref  0.0**
+* ** T_ref2 0.0**
+* **grad_T_bot 0.0   -0.0078125**
+* **grad_T_top 0.0   -0.0078125**
 
-beta_t  0.0001  0.00006944444444444
-beta2_t 0.0
+* **beta_t  0.0001  0.00006944444444444**
+* ** beta2_t 0.0**
 
-noise_t 0.0 3.e-17
+* **noise_t 0.0 3.e-17**
 
-gravity_x 0.0  
-gravity_y 1.0  
-gravity_z 0.0
+* ** gravity_x 0.0**  
+* **gravity_y 1.0 ** 
+* **gravity_z 0.0**
 
-Amp_t 0.0  0.0016  3.91971e-05   0.00005  0.00130208333333333 
-attenuation 0.0390625  
+* ** Amp_t** 0.0  0.0016  3.91971e-05   0.00005  0.00130208333333333 
+* **attenuation** 0.0390625  
+
+***
 
 T_solid -0.5
 latent_heat 1
@@ -77,6 +80,8 @@ cavity_SX 50
 cavity_SY 25
 cavity_SZ 50
 
+***
+
 tau_s 0.8
 S_bot 1.
 S_top 0.
@@ -85,6 +90,8 @@ S_ref 0.0
 beta_s 0.001897778
 
 Amp_s 0.01
+
+***
 
 time_dump_lagr 100
 particle_number 4000
