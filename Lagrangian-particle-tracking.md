@@ -1,1 +1,1 @@
-Maxey-Riley equation + Jeffrey eq. 
+Maxey-Riley equation 
