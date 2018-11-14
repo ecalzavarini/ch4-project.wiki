@@ -2,6 +2,7 @@ The **_param.in_**  file contains all the input parameters the code needs to be 
 Here below an attempt of explaining the meaning of each one of them and the values they can take (denoted {val}).
 
 ***
+Parameter for resuming the final state of a previous simulation
 
 * **resume {val}**, resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values {1} for yes and {0} for no.
 * **resume_u {val}**, resume the populations needed for the velocity (u) and density fields. Takes values {1} for yes and <0> for no. 
@@ -9,6 +10,7 @@ Here below an attempt of explaining the meaning of each one of them and the valu
 * **resume_s {val}**, resume the populations needed for the scalar field (s). Takes values {1} for yes and {0} for no. 
 
 ***
+Parameters for setting the spatial resolution
 
 * **NX {val}**, number of grid points along the X direction, {val} must be an integer number
 * **NY {val}**, number of grid points along the Y direction, {val} must be an integer number
@@ -22,6 +24,7 @@ Here below an attempt of explaining the meaning of each one of them and the valu
 
 
 ***
+Time stepping parameters and output periodicity 
 
 * **time_dt {val}**, time step size, {1.0} in streaming mode, can be different in finite-volume mode
 * **time_start {val}**, set the initial counter time
@@ -30,6 +33,7 @@ Here below an attempt of explaining the meaning of each one of them and the valu
 * **time_dump_diagn {val}** define the time interval for writing the diagnostic measurements, which are written into several ASCII files with the extension _.dat_
 
 ***
+Parameters for the dynamics of the velocity field 
 
 * **tau_u {val}** the relaxation time for the BGK equation for dynamics of the velocity and density fields. It is related to the cinematic viscosity _nu_ as _nu_ = (tau_u - 0.5)/3 therefore {val}>0.5 the suggested upper bound is {val}<2
 * **nu_add {val}** additional extra viscosity added to the system as an extra force. NOTE: for the moment it works only if the system is fully periodic.
@@ -46,6 +50,7 @@ Here below an attempt of explaining the meaning of each one of them and the valu
 * **noise_u 1.e-6**
 
 ***
+Parameters for setting the dynamics of the temperature field
 
 * **tau_t 0.55**
 
@@ -101,7 +106,7 @@ Paramters for the lagrangian particle tracking
 
 * **particle_radius_types 4**
 * **particle_radius_min 1**
-**particle_radius_max 4**
+* **particle_radius_max 4**
 
 * **particle_density_types 3**
 * **particle_density_min 1**
