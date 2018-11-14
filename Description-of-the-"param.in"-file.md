@@ -3,7 +3,7 @@ Here below an attempt of explaining the meaning of each one of them and the <val
 
 ***
 
-**resume** Resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values <1> for yes and <0> for no.
+* **resume** Resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values <1> for yes and <0> for no.
 
 **resume_u** Resume the populations needed for the velocity (u) and density fields. Takes values <1> for yes and <0> for no. 
 
