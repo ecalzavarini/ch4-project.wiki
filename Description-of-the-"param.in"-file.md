@@ -1,10 +1,15 @@
 The _param.in_  file contains all the input parameters the code needs to be used.
-Here below an attempt of explaing each one of them 
+Here below an attempt of explaining the meaning of each one of them and the <value> they can take
 
-**resume** <value either 0 or 1>
-resume_u 0
-resume_t 0
-resume_s 0
+***
+
+**resume** Resume the simulation from previous output files, attempts to read _pop.h5_ for eulerian data and _part.h5_ for lagrangain data. Takes values <1> for yes and <0> for no.
+
+**resume_u** Resume the populations needed for the velocity (u) and density fields. Takes values <1> for yes and <0> for no. 
+
+**resume_t** Resume the populations needed for the temperature field (t). Takes values <1> for yes and <0> for no. 
+
+**resume_s** Resume the populations needed for the scalar field (s). Takes values <1> for yes and <0> for no. 
 
 NX 100
 NY 100
