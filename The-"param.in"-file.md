@@ -101,20 +101,20 @@ Parameters for the scalar field
 ***
 Paramters for the lagrangian particle tracking
 
-* **time_dump_lagr <val>**, define the time interval for writing the full particle informations during runtime. Particles  are written in binary _HDF5_ data format together with a companion *xdmf* file into the directory _RUN_. Shall be an integer number
-* **particle_number <val>**, Total (global) number of particles in the simulation
+* **time_dump_lagr {val}**, define the time interval for writing the full particle informations during runtime. Particles  are written in binary _HDF5_ data format together with a companion *xdmf* file into the directory _RUN_. Shall be an integer number
+* **particle_number {val}**, Total (global) number of particles in the simulation
 
-* **particle_radius_types <val>**, number of radius classes (or types) in the simulation
-* **particle_radius_min <val>**, minimum particle radius
-* **particle_radius_max <val>**, maximal particle radius
+* **particle_radius_types {val}**, number of radius classes (or types) in the simulation
+* **particle_radius_min {val}**, minimum particle radius
+* **particle_radius_max {val}**, maximal particle radius
 
-* **particle_density_types <val>**
-* **particle_density_min <val>**
-* **particle_density_max <val>**
+* **particle_density_types {val}**
+* **particle_density_min {val}**
+* **particle_density_max {val}**
 
-* **tau_drag_types <val>**
-* **tau_drag_min <val>**
-* **tau_drag_max <val>**
+* **tau_drag_types {val}**
+* **tau_drag_min {val}**
+* **tau_drag_max {val}**
 
 * **beta_coeff_types <val>**
 * **beta_coeff_min <val>**
