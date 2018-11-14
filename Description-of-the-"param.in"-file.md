@@ -18,17 +18,19 @@ Here below an attempt of explaining the meaning of each one of them and the <val
 * **SY <val>**, domain size along the X direction, <val> can be a floating point number
 * **SZ <val>**, domain size along the X direction, <val> can be a floating point number
 
-**NOTE:** when the code is used in the streaming mode, one should set SX=NX, SY=NY, SZ=NZ. If the code is used in finite volume mode they can instead be different.
+**NOTE:** when the code is used in the _streaming mode_, one should set SX=NX, SY=NY, SZ=NZ. If the code is used in _finite volume mode_ they can instead be different.
 
 
 ***
 
+* **time_dt <val>**, time step size, <1.0> in streaming mode, can be different in finite-volume mode
+* **time_start <val>**, set the initial counter time
+* **time_end <val>**, set the final time of the simulation
+* **time_dump_field <val>** define the time interval for writing the eulerian fields during runtime. Eulerian fields are written in binary _HDF5_ data format together with a companion *xdmf* file into the directory _RUN_.
+* **time_dump_diagn <val>** define the time interval for writing the diagnostic measurements, which are written into several ASCII files with the extension _.dat_
 
-time_dt 1.0
-time_start 0.0
-time_end 1.
-time_dump_field 1.
-time_dump_diagn 1.
+***
+
 
 tau_u 1.0
 nu_add 0.0
