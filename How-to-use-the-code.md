@@ -1,9 +1,3 @@
-###  Compiling the code
-_make -f Makefile.ch4_
-### Running the code
-To launch the code on two processes type
-_mpirun_ _-np_ _2_  _./ch4_
-
 ### Needed libraries 
 1. C compiler 
 
@@ -17,50 +11,64 @@ _mpirun_ _-np_ _2_  _./ch4_
 
    Download the latest source code from _https://www-lb.open-mpi.org/software/ompi/v4.0/_
 
-   unzip the file, then from inside the unzipped folder do the following
+   Unzip the file, then from inside the unzipped folder do the following
 
-   type "./configure --prefix=$HOME/software/openmpi"
+   Type "./configure --prefix=$HOME/software/openmpi"
 
-   type "make" 
+   Type "make" 
 
-   type "make install"
+   Type "make install"
 
 3. Data handling library **HDF5**
+
    Download the latest source code from _https://www.hdfgroup.org/downloads/hdf5/source-code/_
-   unzip the file, then from inside the unzipped folder do the following
-   type "./configure --enable-parallel --prefix=$HOME/software/hdf5"
-   type "make" 
-   type "make install"
+
+   Unzip the file, then from inside the unzipped folder do the following
+
+   Type "./configure --enable-parallel --prefix=$HOME/software/hdf5"
+
+   Type "make" 
+
+   Type "make install"
 
 ### Modify your .bashrc file
 Open in edit mode the file **.bashrc** in your $HOME directory
 
 Add the following lines 
 
-export PATH = /usr/local/bin/:\$PATH
+export PATH = /usr/local/bin/:$PATH
 
-export PATH = \$PATH:\$HOME/software/openmpi/bin/
+export PATH = $PATH:$HOME/software/openmpi/bin/
 
-export PATH = \$PATH:\$HOME/software/hdf5/bin/
+export PATH = $PATH:\$HOME/software/hdf5/bin/
 
 export LD_LIBRARY_PATH=/usr/local/lib/:$LD_LIBRARY_PATH 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:\$HOME/software/openmpi/lib/
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:\$HOME/software/hdf5/lib/
 
-export DYLD\_LIBRARY\_PATH=/usr/local/lib/:\$DYLD\_LIBRARY\_PATH\\
-export DYLD\_LIBRARY\_PATH=\$DYLD\_LIBRARY\_PATH:\$HOME/software/openmpi/lib/\\
-export DYLD\_LIBRARY\_PATH=\$DYLD\_LIBRARY\_PATH:\$HOME/software/hdf5/lib/\\
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/software/openmpi/lib/
 
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/software/hdf5/lib/
 
-export C\_INCLUDE\_PATH=\$C\_INCLUDE\_PATH:\$HOME/software/openmpi/include/\\
+export DYLD_LIBRARY_PATH=/usr/local/lib/:$DYLD_LIBRARY_PATH
 
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$HOME/software/openmpi/lib/
 
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$HOME/software/hdf5/lib/
+
+export C_INCLUDE_PATH=$C_INCLUDE_PATH:$HOME/software/openmpi/include/
 
 ### Other useful software
 **Gnuplot** http://www.gnuplot.info/
+
 **Visit** https://wci.llnl.gov/codes/visit/
+
 **Paraview** www.paraview.org
 
+###  Compiling the code
+_make -f Makefile.ch4_
+
+### Running the code
+To launch the code on two processes type
+_mpirun_ _-np_ _2_  _./ch4_
 
 
 
