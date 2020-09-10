@@ -63,12 +63,22 @@ export C_INCLUDE_PATH=$C_INCLUDE_PATH:$HOME/software/openmpi/include/
 
 **Paraview** www.paraview.org
 
+**Python** https://www.python.org
+
 ###  Compiling the code
 _make -f Makefile.ch4_
 
 ### Running the code
 To launch the code on two processes type
 _mpirun_ _-np_ _2_  _./ch4_
+
+### Visualize the results 
+The code creates two type of files the ASCII *.dat files and the binary files which are in the folder RUN.
+
+The *.dat file can be visualized with **Gnuplot**
+
+The files in RUN are of two types the *.h5 files containing the data and the accompanying metadata files *.xmf .
+The latter files can be opened either with **Visit** or with **Paraview**
 
 
 
